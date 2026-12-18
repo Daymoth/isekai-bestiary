@@ -1,0 +1,28 @@
+{
+  "id": "MON-0001",
+  "name": "스칼코",
+  "classification": "원시 핵형 몬스터",
+  "image": "https://i.postimg.cc/RZc0gXtV/MON-0001.png",
+  "imageStatus": "external reference, not independently verified",
+  "location": "실버우드 숲",
+  "stats": {
+    "strength": 2,
+    "agility": 3,
+    "intelligence": 0,
+    "wisdom": 0,
+    "perception": 2,
+    "health": 2,
+    "charisma": 0
+  },
+  "hp": {
+    "outer": 12,
+    "central": 4
+  },
+  "stamina": 15,
+  "mana": 30,
+  "loot": [
+    "최하급 마석",
+    "외막",
+    "기관"
+  ]
+}
